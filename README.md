@@ -1,5 +1,5 @@
 # GreenBasket — Smart Grocery Marketplace & Delivery System
-    
+     
 ## Purpose
 
 GreenBasket is a full-stack online grocery marketplace and delivery platform that connects customers with verified local grocery stores. Customers can browse and filter groceries, add items to a persistent shopping cart, place orders using Cash on Delivery or SSLCommerz, track deliveries, and get meal planning and product recommendations from an integrated Google Gemini AI Grocery Assistant. Store Managers manage their assigned store's inventory, products, and incoming orders, while Administrators monitor platform-wide statistics, store manager accounts, and payment transactions.
