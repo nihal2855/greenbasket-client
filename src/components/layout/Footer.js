@@ -128,9 +128,25 @@ export default function Footer() {
                     </div>
                 </div>
 
-                <div className="mt-10 pt-6 border-t border-[#dcece0] flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[#4b5563]">
+                <div className="mt-10 pt-6 border-t border-[#dcece0] flex flex-col md:flex-row items-center justify-between gap-3 text-xs text-[#4b5563]">
                     <p>© {new Date().getFullYear()} GreenBasket. All rights reserved.</p>
-                    <p>Fresh groceries delivered with secure COD and SSLCommerz payments.</p>
+                    <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
+                        <Link
+                            href="/privacy-policy"
+                            className="font-medium hover:text-[#15803d] transition-colors whitespace-nowrap"
+                        >
+                            Privacy Policy
+                        </Link>
+                        <Link
+                            href="/terms-of-service"
+                            className="font-medium hover:text-[#15803d] transition-colors whitespace-nowrap"
+                        >
+                            Terms of Service
+                        </Link>
+                    </div>
+                    <p className="text-center md:text-right">
+                        Fresh groceries delivered with secure COD and SSLCommerz payments.
+                    </p>
                 </div>
             </div>
         </footer>
